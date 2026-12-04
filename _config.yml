@@ -22,9 +22,9 @@ platforms:
   - name: Substack
     icon: <i class="fa-solid fa-newspaper"></i>
     link: https://corbindiaz.substack.com/
-  - name: Resume
+  - name: CV
     icon: <i class="fa-solid fa-file-lines"></i>
-    link: ../assets/files/Diaz_Corbin_Resume_5_26_26.pdf
+    link: ../assets/files/Diaz_Corbin_CV_11_28_26.pdf
   - name: Email
     icon: <i class="fa fa-envelope" aria-hidden="true"></i>
     link: mailto:corbin.s.diaz@gmail.com

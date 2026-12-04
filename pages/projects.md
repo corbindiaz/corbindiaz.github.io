@@ -218,6 +218,8 @@ This is command line poker game built in jupyter notebook that I created during 
 
 <div id="Reports" class="tabcontent" markdown="1" style="display:none;">
 
+This tab includes reports unconnected to a particular research project. To see my research reports, please see the research page.
+
 ## Gated Recurrent Neural Networks Report
 ### Written Spring 2026
 
